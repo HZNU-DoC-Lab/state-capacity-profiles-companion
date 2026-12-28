@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the aggregate checks or plots."
+title: "State–Capacity Profiles"
+type: software
+authors:
+  - name: "HZNU-DoC-Lab"
+version: "0.1.0"
+date-released: 2026-12-27
+repository-code: "https://github.com/HZNU-DoC-Lab/state-capacity-profiles-companion"
+license: MIT

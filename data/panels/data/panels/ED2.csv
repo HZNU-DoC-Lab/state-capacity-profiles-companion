@@ -1,0 +1,111 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,RNN,0.0151208041563281,,,figures/checkpoints,11,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,RNN,0.0199253960824655,,,figures/checkpoints,35,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,RNN,0.017095444268036,,,figures/checkpoints,59,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,RNN,0.0182238532448305,,,figures/checkpoints,683,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,RNN,0.0163569677702868,,,figures/checkpoints,719,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,RNN,0.0156013749873938,,,figures/checkpoints,563,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,RNN,0.0140320415388942,,,figures/checkpoints,587,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,RNN,0.0131605760536192,,,figures/checkpoints,611,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,RNN,0.0170812713883616,,,figures/checkpoints,635,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,RNN,0.0161019832820824,,,figures/checkpoints,659,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,GRU,0.0012963397549791,,,figures/checkpoints,83,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,GRU,0.0013150926658978,,,figures/checkpoints,107,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,GRU,0.0013997113375163,,,figures/checkpoints,131,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,GRU,0.0012574342207633,,,figures/checkpoints,371,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,GRU,0.0016253370971411,,,figures/checkpoints,395,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,GRU,0.0012936067552919,,,figures/checkpoints,227,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,GRU,0.0016237073806752,,,figures/checkpoints,299,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,GRU,0.00137871219642,,,figures/checkpoints,275,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,GRU,0.0013238407411622,,,figures/checkpoints,251,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,GRU,0.0014528435122462,,,figures/checkpoints,347,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,LSTM,0.0028059646744282,,,figures/checkpoints,167,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,LSTM,0.0023050294254236,,,figures/checkpoints,179,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,LSTM,0.0028378386992833,,,figures/checkpoints,203,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,LSTM,0.0030151869246063,,,figures/checkpoints,515,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,LSTM,0.0027622300735775,,,figures/checkpoints,539,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,LSTM,0.0026916802689944,,,figures/checkpoints,323,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,LSTM,0.0022516078540461,,,figures/checkpoints,419,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,LSTM,0.002813331507167,,,figures/checkpoints,443,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,LSTM,0.0047225558381482,,,figures/checkpoints,467,nll,1,direct
+ED2,a,a   H128 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,LSTM,0.0031277046171399,,,figures/checkpoints,491,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,RNN,0.0174260896142345,,,figures/checkpoints,23,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,RNN,0.0100027486880873,,,figures/checkpoints,47,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,RNN,0.0177793505593222,,,figures/checkpoints,71,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,RNN,0.0141252438544985,,,figures/checkpoints,695,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,RNN,0.0245909697553418,,,figures/checkpoints,707,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,RNN,0.0166932208172453,,,figures/checkpoints,575,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,RNN,0.013658929536282,,,figures/checkpoints,599,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,RNN,0.0139814481161453,,,figures/checkpoints,623,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,RNN,0.4621868904723484,,,figures/checkpoints,647,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,RNN,0.0135110473541387,,,figures/checkpoints,671,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,GRU,0.0005264403488377,,,figures/checkpoints,95,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,GRU,1.2143321896786698,,,figures/checkpoints,119,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,GRU,0.0005137121912672,,,figures/checkpoints,143,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,GRU,0.0006045374631762,,,figures/checkpoints,383,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,GRU,0.0007321055431694,,,figures/checkpoints,407,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,GRU,0.0006080191393258,,,figures/checkpoints,239,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,GRU,0.0005742159591239,,,figures/checkpoints,311,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,GRU,0.0005011330199229,,,figures/checkpoints,287,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,GRU,0.0005296737326478,,,figures/checkpoints,263,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,GRU,0.0004216979852536,,,figures/checkpoints,359,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,11,LSTM,0.001591245264824,,,figures/checkpoints,155,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,23,LSTM,0.0012798464937498,,,figures/checkpoints,191,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,37,LSTM,0.0012434156780168,,,figures/checkpoints,215,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,53,LSTM,0.0014966018435237,,,figures/checkpoints,527,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,69,LSTM,0.001687148610032,,,figures/checkpoints,551,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,101,LSTM,0.0014359932606721,,,figures/checkpoints,335,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,117,LSTM,0.0016537167737347,,,figures/checkpoints,431,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,133,LSTM,0.001107633196509,,,figures/checkpoints,455,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,149,LSTM,0.0013076886863567,,,figures/checkpoints,479,nll,1,direct
+ED2,b,b   H256 by training seed,Full-sequence NLL,Seed (mixed n-back),cloud,,165,LSTM,0.001793151207775,,,figures/checkpoints,503,nll,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,50,GRU 23,0.6218230855464936,,,figures/windows,62,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,100,GRU 23,0.6069948637485504,,,figures/windows,63,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,150,GRU 23,0.4831503492593765,,,figures/windows,64,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,200,GRU 23,0.2697603672742844,,,figures/windows,65,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,250,GRU 23,0.0631690039485693,,,figures/windows,66,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,300,GRU 23,0.0260699862614274,,,figures/windows,67,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,350,GRU 23,0.0099944323580712,,,figures/windows,68,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,400,GRU 23,0.0048681063717231,,,figures/windows,69,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,450,GRU 23,0.0029656015196815,,,figures/windows,70,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,500,GRU 23,0.0018831638083793,,,figures/windows,71,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,550,GRU 23,0.0013491456443443,,,figures/windows,72,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,600,GRU 23,0.0010183285130187,,,figures/windows,73,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,650,GRU 23,0.0007760535867419,,,figures/windows,74,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,700,GRU 23,0.0006203397910576,,,figures/windows,75,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,750,GRU 23,0.0005015602248022,,,figures/windows,76,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,800,GRU 23,0.0004302782478043,,,figures/windows,77,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,850,GRU 23,0.0003685870708432,,,figures/windows,78,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,900,GRU 23,0.0003142170328646,,,figures/windows,79,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,950,GRU 23,0.0002694220398552,,,figures/windows,80,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,1000,GRU 23,0.012367180318397,,,figures/windows,81,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,50,RNN 149,0.6199408459663391,,,figures/windows,1142,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,100,RNN 149,0.6125489044189453,,,figures/windows,1143,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,150,RNN 149,0.6113026058673858,,,figures/windows,1144,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,200,RNN 149,0.6115247333049774,,,figures/windows,1145,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,250,RNN 149,0.6102951049804688,,,figures/windows,1146,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,300,RNN 149,0.6120750021934509,,,figures/windows,1147,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,350,RNN 149,0.6059063851833344,,,figures/windows,1148,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,400,RNN 149,0.5755465042591095,,,figures/windows,1149,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,450,RNN 149,0.6138002800941468,,,figures/windows,1150,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,500,RNN 149,0.6240992677211762,,,figures/windows,1151,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,550,RNN 149,0.6137229764461517,,,figures/windows,1152,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,600,RNN 149,0.6116936957836151,,,figures/windows,1153,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,650,RNN 149,0.6105746340751648,,,figures/windows,1154,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,700,RNN 149,0.6115055501461029,,,figures/windows,1155,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,750,RNN 149,0.6109710025787354,,,figures/windows,1156,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,800,RNN 149,0.6102558016777039,,,figures/windows,1157,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,850,RNN 149,0.6127055895328521,,,figures/windows,1158,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,900,RNN 149,0.6103974163532258,,,figures/windows,1159,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,950,RNN 149,0.6068739020824432,,,figures/windows,1160,loss,1,direct
+ED2,c,c   Two H256 training trajectories,Mean training loss,Update ending each 50-step bin,log,,1000,RNN 149,0.6061331641674041,,,figures/windows,1161,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,991,Estimate,0.000352610455593,,,sources/trace,1992,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,992,Estimate,0.0010914574377238,,,sources/trace,1993,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,993,Estimate,0.0005543105653487,,,sources/trace,1994,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,994,Estimate,0.0017190867802128,,,sources/trace,1995,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,995,Estimate,0.0005917455418966,,,sources/trace,1996,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,996,Estimate,0.0004461795906536,,,sources/trace,1997,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,997,Estimate,0.0004984640982002,,,sources/trace,1998,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,998,Estimate,0.0071454513818025,,,sources/trace,1999,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,999,Estimate,0.3173193633556366,,,sources/trace,2000,loss,1,direct
+ED2,d,d   Terminal GRU minibatches,Training loss,"Update, seed 23",log,,1000,Estimate,0.2728917300701141,,,sources/trace,2001,loss,1,direct

@@ -1,0 +1,9 @@
+comparison,outcome,size,total,gain,loss,directional_gain
+history,Next choice,8B,13,11,0,13
+history,Next choice,70B,13,10,0,13
+history,Later accuracy,8B,16,0,1,6
+history,Later accuracy,70B,16,0,1,6
+parent,Next choice,8B,13,10,3,
+parent,Next choice,70B,13,12,0,
+parent,Later accuracy,8B,16,0,1,
+parent,Later accuracy,70B,16,1,1,

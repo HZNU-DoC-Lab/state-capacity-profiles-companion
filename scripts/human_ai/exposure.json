@@ -1,0 +1,100 @@
+{
+  "experiments": [
+    {
+      "stream": "Stroop",
+      "study": "busch2024_stroop",
+      "stratum": "C",
+      "records": "113"
+    },
+    {
+      "stream": "Navon",
+      "study": "busch2024_navon",
+      "stratum": "C",
+      "records": "115"
+    },
+    {
+      "stream": "Switch1",
+      "study": "phaneuf-hadd_2025_cogeff",
+      "stratum": "C",
+      "records": "136"
+    },
+    {
+      "stream": "Switch2",
+      "study": "phaneuf-hadd_2025_cogeff",
+      "stratum": "C",
+      "records": "134"
+    },
+    {
+      "stream": "List",
+      "study": "haridi2024memory",
+      "stratum": "B",
+      "records": "157"
+    },
+    {
+      "stream": "Visual",
+      "study": "haridi2024memoryVisualContext",
+      "stratum": "B",
+      "records": "136"
+    },
+    {
+      "stream": "Semantic",
+      "study": "haridi2024memorySemanticContext",
+      "stratum": "B",
+      "records": "105"
+    },
+    {
+      "stream": "Brightness",
+      "study": "marshall_2022_brightness",
+      "stratum": "C",
+      "records": "106"
+    },
+    {
+      "stream": "Contrast",
+      "study": "hellmann_unpublished_brightness",
+      "stratum": "C",
+      "records": "42"
+    },
+    {
+      "stream": "Dots",
+      "study": "pirrone_2018_dots",
+      "stratum": "C",
+      "records": "19"
+    },
+    {
+      "stream": "Keys1",
+      "study": "wu2023chunking",
+      "stratum": "A",
+      "records": "132"
+    },
+    {
+      "stream": "Keys2",
+      "study": "wu2023chunking",
+      "stratum": "A",
+      "records": "106"
+    },
+    {
+      "stream": "Rules",
+      "study": "badham2017deficits",
+      "stratum": "A",
+      "records": "85"
+    },
+    {
+      "stream": "Category1",
+      "study": "levering2020revisiting",
+      "stratum": "A",
+      "records": "126"
+    },
+    {
+      "stream": "Category2",
+      "study": "levering2020revisiting",
+      "stratum": "A",
+      "records": "102"
+    },
+    {
+      "stream": "Weather",
+      "study": "speekenbrink2008learning",
+      "stratum": "A",
+      "records": "23"
+    }
+  ]
+}

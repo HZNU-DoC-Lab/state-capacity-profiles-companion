@@ -1,0 +1,10 @@
+# Fig2  |  From the package root, run Rscript --vanilla render.R Fig2
+if (sys.nframe() == 0L) source("by_figure/common.R", encoding="UTF-8")
+start('Fig2',152)
+place(two('a',1,'Interventions and matched performance',41))
+forest(two('b',2,'Classification at matched accuracy',41),mult(P(1,'a'),100),seq(50,100,10),'Balanced accuracy (%)',17,c(B,V),ref=50,leg=c('Held-out pair','Held-out architecture'),lim=c(47,100))
+forest(two('c',1,'Which features identify the intervention?',50,46),mult(P(1,'b'),100),seq(50,90,10),'Balanced accuracy (%)',29,ref=50,labs=c('All features','Size only','Size removed','Behaviour','Behaviour + activity'),lim=c(47,90),tracks=T,point=c(N,R,B,V,B))
+forest(two('d',2,'Transfer to n-back',50,46),mult(P(2,'a','n-back'),100),seq(46,60,2),'Balanced accuracy (%)',25,ref=50,labs=c('New seed','New architecture','New width','New task','Reversed roles'),lim=c(44,61),point=c(B,B,B,R,R))
+curveP(two('e',1,'Memory performance across widths',50,100),mult(P(3,'a'),100),seq(50,100,10),'Balanced accuracy (%)',c(B,V),ylim=c(47,102),leg=c('Mixed training','Single-task training'))
+curveP(two('f',2,'Loss under three replay conditions',50,100),P(4,'a'),seq(0,.5,.1),'Late loss (NLL)',c(B,R,G),leg=c('Clean','Continuous noise','Withdrawal'),ylim=c(-.01,.55))
+end()

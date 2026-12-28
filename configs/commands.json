@@ -1,0 +1,50 @@
+{
+  "outputs": {
+    "figures": [
+      "paper_figures/outputs/R_session.txt"
+    ]
+  },
+  "verify": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "verify.py"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "verify.py",
+        "--statistics-only"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_seeds.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_sources.py"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "argv": [
+        "Rscript",
+        "--vanilla",
+        "render.R"
+      ],
+      "cwd": "paper_figures"
+    }
+  ]
+}

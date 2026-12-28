@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"RNN","Global",0.50672582011484,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","13","spearman_rho_old",1,"direct"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"RNN","Training fold",0.877316345273454,,,"o:AI-legacy/hybrid_fold","12","spearman_rho",1,"direct"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"GRU","Global",0.117227615101194,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","5","spearman_rho_old",1,"direct"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"GRU","Training fold",0.507986332105175,,,"o:AI-legacy/hybrid_fold","4","spearman_rho",1,"direct"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"LSTM","Global",0.0668071354877773,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","9","spearman_rho_old",1,"direct"
+"FigS2a","Fig1","c","c   Ranking state intensity","Spearman correlation","","point",0,"LSTM","Training fold",0.375632573119956,,,"o:AI-legacy/hybrid_fold","8","spearman_rho",1,"direct"

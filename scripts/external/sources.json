@@ -1,0 +1,27 @@
+{
+  "train": [
+    "train-00000-of-00007.parquet",
+    "train-00001-of-00007.parquet",
+    "train-00002-of-00007.parquet",
+    "train-00003-of-00007.parquet",
+    "train-00004-of-00007.parquet",
+    "train-00005-of-00007.parquet",
+    "train-00006-of-00007.parquet"
+  ],
+  "studies": [
+    "study1.csv",
+    "study2.csv"
+  ],
+  "digests": {
+    "train-00000-of-00007.parquet": "4221eaba27eca892ee703216417550962d687d61f86dad18ddce37a31998be89",
+    "train-00001-of-00007.parquet": "ff20a3974c660499892e92e2ede8b3dfdd18ab4a6db732fbe1b8d4fa4e909f6c",
+    "train-00002-of-00007.parquet": "410fe80fef19e9dcb42589a2a26117b9246e762edc93818b7e05c035ef792949",
+    "train-00003-of-00007.parquet": "4efe5b5993639abf8a41677d6638c58ccb402b6068f5f721a0ea85e2d1ad5e4c",
+    "train-00004-of-00007.parquet": "a2172ea5cdcf0f52f439e17778bab49e23b86ce40c0682fafc631367f322728b",
+    "train-00005-of-00007.parquet": "e906746a3e9c7c608b14dcf13c51ee0449f73fda5f7a41e143998a732b5231e3",
+    "train-00006-of-00007.parquet": "cfc8464336639cb8af7bf25ebbab70b600bd67a84999ecab4862be957ef0a834",
+    "study1.csv": "6ff0897d0d2006cba011528500bf0e730fde0fad2a51eb2f45c86e87851589aa",
+    "study2.csv": "24b96720437676b634bf9168b45f1285b81588ddaf137dca34ed31e9de751549",
+    "prompts_training.jsonl": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01"
+  }
+}

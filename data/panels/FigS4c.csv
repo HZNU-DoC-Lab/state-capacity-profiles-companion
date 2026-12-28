@@ -1,0 +1,3 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS4c","ED4","b","b   Load by capacity in Berlin","Interaction coefficient","Full model","point",0,"Accuracy","Estimate",0.142597276163554,0.112582916309228,0.167768592049881,"o:full",4,"beta",1,"direct"
+"FigS4c","ED4","b","b   Load by capacity in Berlin","Interaction coefficient","Full model","point",0,"Median RT","Estimate",-0.114363897648245,-0.201765642502934,0.076207377494541,"o:full",8,"beta",1,"direct"

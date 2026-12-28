@@ -1,0 +1,3 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS4b","Fig6","b","b   Sleep restriction","Score change (pp)","Short minus normal sleep","point",0,"2-back","Estimate",-0.5050505050505,-3.43484848484848,2.06161616161615,"figures/H",4,"mean",100,"direct"
+"FigS4b","Fig6","b","b   Sleep restriction","Score change (pp)","Short minus normal sleep","point",0,"Sternberg","Estimate",-2.89351852291666,-5.67129630630208,-0.23148148536458,"figures/H",5,"mean",100,"direct"

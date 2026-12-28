@@ -1,0 +1,6 @@
+id,endpoint,total,estimable,passed
+HA1,Stability,80,75,0
+HA2,Demand,160,115,11
+HA3,Sequence,80,80,18
+HA4,Discrepancy,2,2,0
+HA5,Prediction,128,116,51

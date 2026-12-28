@@ -1,0 +1,259 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,8,Clean,0.3655375722286985,0.3596539535830164,0.3719663596461434,sources/recovery,650,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,16,Clean,0.233605438373491,0.2240677464980866,0.2437268478566411,sources/recovery,662,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,32,Clean,0.0773508187952154,0.0727819822401035,0.0824045757864656,sources/recovery,674,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,64,Clean,0.0149949427812083,0.0130658379442897,0.0172349319969684,sources/recovery,686,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,128,Clean,0.0052462110419461,0.0047815287570328,0.0056564000321149,sources/recovery,698,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,256,Clean,0.0653766540775503,0.0048265665566873,0.1711892835776932,sources/recovery,710,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,8,On,0.5071391741740545,0.4940209023991303,0.5201673982168548,sources/recovery,651,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,16,On,0.4498991066839529,0.4343745373607411,0.4668447838094106,sources/recovery,663,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,32,On,0.2970686838541343,0.2852139811800958,0.3108826197201329,sources/recovery,675,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,64,On,0.1664146991120539,0.1535440246297265,0.1815124594739934,sources/recovery,687,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,128,On,0.0945338310753279,0.084219087716014,0.1051969889004939,sources/recovery,699,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,256,On,0.1285021888230128,0.0716565575277125,0.2241904743947003,sources/recovery,711,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,8,Off,0.3768686071327737,0.371845984464362,0.3824995611335458,sources/recovery,652,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,16,Off,0.2568608369997008,0.2479490989911903,0.2652145403527352,sources/recovery,664,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,32,Off,0.1025657330744365,0.0981344022776806,0.10736594281487,sources/recovery,676,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,64,Off,0.0385039459797366,0.0315922265047559,0.0458258451328642,sources/recovery,688,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,128,Off,0.0185760313205899,0.0163420391346593,0.0210827668410783,sources/recovery,700,mean,1,direct
+Fig4,a,a   Late performance,Negative log likelihood,Hidden units,line,0.0,256,Off,0.0797317812975799,0.0201719217654494,0.1829722067466644,sources/recovery,712,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,8,Damage,0.1416016019453559,0.1280007064043503,0.1562212561365384,sources/recovery,653,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,16,Damage,0.2162936683104617,0.1990800974901593,0.2363109159111415,sources/recovery,665,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,32,Damage,0.2197178650589188,0.207164944404091,0.2352786727964216,sources/recovery,677,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,64,Damage,0.1514197563308455,0.1386252860545694,0.1668960717801501,sources/recovery,689,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,128,Damage,0.0892876200333817,0.0790749468431514,0.0998837658806202,sources/recovery,701,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,256,Damage,0.0631255347454624,0.0530615928466177,0.0725544202959015,sources/recovery,713,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,8,Benefit,0.1302705670412807,0.1186653981625825,0.1427667568242729,sources/recovery,654,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,16,Benefit,0.193038269684252,0.1788983667750432,0.2093090912988663,sources/recovery,666,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,32,Benefit,0.1945029507796977,0.1839534592699063,0.2072257266403177,sources/recovery,678,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,64,Benefit,0.1279107531323172,0.1206268866404737,0.1370077708310406,sources/recovery,690,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,128,Benefit,0.0759577997547379,0.0673432924611377,0.084578646613932,sources/recovery,702,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,256,Benefit,0.0487704075254328,0.0413174802687562,0.055686622563277,sources/recovery,714,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,8,Residual,0.0113310349040751,0.009177149534779,0.0136470704055239,sources/recovery,655,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,16,Residual,0.0232553986262096,0.02011792861658,0.0271461182852086,sources/recovery,667,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,32,Residual,0.025214914279221,0.02303596360562,0.0277833447370585,sources/recovery,679,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,64,Residual,0.0235090031985282,0.0170123356926651,0.0310229335734796,sources/recovery,691,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,128,Residual,0.0133298202786437,0.0111574822609703,0.0156728403212566,sources/recovery,703,mean,1,direct
+Fig4,b,b   Damage and withdrawal,Loss difference,Hidden units,line,0.0,256,Residual,0.0143551272200295,0.0110961057325754,0.0175686686941458,sources/recovery,715,mean,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,8,Ratio of means,0.919979472347722,,,sources/ratios,56,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,16,Ratio of means,0.8924822959087753,,,sources/ratios,57,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,32,Ratio of means,0.8852395808940726,,,sources/ratios,58,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,64,Ratio of means,0.8447428276983744,,,sources/ratios,59,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,128,Ratio of means,0.8507091993978535,,,sources/ratios,60,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,256,Ratio of means,0.7725939704445597,,,sources/ratios,61,aggregate_ratio,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,8,Mean of ratios,0.9300692141422012,,,sources/ratios,56,mean_individual,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,16,Mean of ratios,0.897961258724011,,,sources/ratios,57,mean_individual,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,32,Mean of ratios,0.8863882148007141,,,sources/ratios,58,mean_individual,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,64,Mean of ratios,0.8555176754704139,,,sources/ratios,59,mean_individual,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,128,Mean of ratios,0.8590588840919494,,,sources/ratios,60,mean_individual,1,direct
+Fig4,c,c   Fraction recovered,Fraction,Hidden units,line,,256,Mean of ratios,0.8172475438547506,,,sources/ratios,61,mean_individual,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H8,0.079225982696825,0.067020159616153,0.0950612464817902,figures/E,2,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H8,0.1292144581124252,0.1131462706626507,0.1469630686454454,figures/E,3,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H8,0.135361708826241,0.1162279929486739,0.1563086653385321,figures/E,4,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H8,0.142567351690649,0.1287642286374903,0.1573719755292328,figures/E,5,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H8,0.1580804846776126,0.1367841837012853,0.1825573949940798,figures/E,6,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H8,0.1308138332992678,0.1216352343113047,0.1416019798158701,figures/E,7,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H8,0.141562865804637,0.129041112719414,0.1557213579672559,figures/E,8,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H8,0.1311189978080076,0.1182476021117187,0.1447625853747937,figures/E,9,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H8,0.141815429017576,0.1224375979004222,0.1634626527086361,figures/E,10,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H8,0.1296591668514758,0.1190820577397316,0.1407319569920659,figures/E,11,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H8,0.1393541670466259,0.1218834890654231,0.1596701790614344,figures/E,12,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H8,0.1412587304831409,0.1210680268608965,0.1638124866699732,figures/E,13,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H8,0.1384123405913307,0.1222306088636917,0.1579089525192668,figures/E,14,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H8,0.1393736511847244,0.1212624337694075,0.1590542700298735,figures/E,15,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H8,0.1481504904423315,0.1278986728801434,0.1700731243376793,figures/E,16,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H8,0.1444811857406365,0.1254096306653772,0.1632894875920318,figures/E,17,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H8,0.1290377072485467,0.1132378948903401,0.1449298960570774,figures/E,18,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H8,0.0917931405913378,0.0734815802469111,0.1142860706807099,figures/E,19,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H8,0.0698831815082039,0.0524540088498392,0.0873597834584503,figures/E,20,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H8,0.0282536785550327,0.0224211789677761,0.0348786025858174,figures/E,21,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H8,0.0081245280743075,0.0049681766450518,0.0116322691247548,figures/E,22,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H8,0.0051623260412883,0.0032643429880739,0.0070695281132276,figures/E,23,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H8,0.0014605662165845,4.7604022241268e-05,0.002829146151381,figures/E,24,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H8,-0.0005719673174304,-0.0016181953275179,0.0002214272566636,figures/E,25,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H8,0.0002686384616786,-0.0003984837258094,0.0009450309353236,figures/E,26,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H8,0.0001827760696626,-0.0002652067041019,0.0005985519277276,figures/E,27,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H8,-0.0001014622251123,-0.0003289218972251,0.0001643326837151,figures/E,28,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H8,-0.0004472659741602,-0.0008283109488457,-0.0001272919756472,figures/E,29,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H8,-3.316830568832701e-05,-0.0001698614779736,0.0001147178471002,figures/E,30,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H8,9.809768895970329e-05,-1.1133323835246514e-05,0.0002139591864229,figures/E,31,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H8,-5.408717230437441e-05,-0.0001019340959604,-4.751192552793864e-06,figures/E,32,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H8,1.1584401460129178e-05,-7.338930945293767e-05,0.0001051037435668,figures/E,33,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H8,-1.0813186778660611e-06,-8.168849714076396e-05,6.393834928371713e-05,figures/E,34,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H8,-0.0001009326257065,-0.0003370363428324,3.126027426359927e-05,figures/E,35,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H8,3.0075603917542523e-05,1.936269080451615e-06,6.518191751085047e-05,figures/E,36,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H16,0.0940244889180798,0.0843255869760914,0.1039297225835203,figures/E,37,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H16,0.1970839831428418,0.1674779270460218,0.2308342023859403,figures/E,38,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H16,0.2105523187233466,0.1860128789624951,0.2459478675024373,figures/E,39,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H16,0.2324446028036301,0.2099079135140867,0.2559043154231682,figures/E,40,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H16,0.2051104386950768,0.1912702710078168,0.2228614057147014,figures/E,41,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H16,0.2194240227234145,0.195601710991748,0.2428672603360479,figures/E,42,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H16,0.2389456899859554,0.2140437751159576,0.2682790979917587,figures/E,43,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H16,0.2115684317636758,0.1861907540145492,0.2421902122579745,figures/E,44,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H16,0.2315802298716471,0.2144587048175018,0.2514223104557981,figures/E,45,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H16,0.2276489064458857,0.2007165353500948,0.255114494557614,figures/E,46,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H16,0.2130454107430655,0.1922282032317568,0.2321065590752137,figures/E,47,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H16,0.2165589739885138,0.1896055553456021,0.250999235251678,figures/E,48,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H16,0.2201950705511052,0.1948962549556654,0.2459976573415499,figures/E,49,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H16,0.2262075920685759,0.2039246439939388,0.2517647573300807,figures/E,50,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H16,0.2280246930915498,0.1947214165599,0.2709842948828487,figures/E,51,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H16,0.2225529928171579,0.1986994646536823,0.2464515316599977,figures/E,52,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H16,0.223144102268961,0.1985398302786006,0.2553762860502365,figures/E,53,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H16,0.1699526011935759,0.148578013317188,0.1921482398312649,figures/E,54,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H16,0.1455115670170693,0.1195275148592911,0.1805427896666314,figures/E,55,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H16,0.0614081481683886,0.0546359634468524,0.0694032882536536,figures/E,56,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H16,0.0199372464711757,0.0161623480820602,0.0240398691089133,figures/E,57,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H16,0.0091142083839926,0.0071693856952588,0.0107929286310232,figures/E,58,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H16,0.0066589383340975,0.0038322531659147,0.0098407964034162,figures/E,59,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H16,0.0012102385187753,-4.4079685509120994e-05,0.0025236155827099,figures/E,60,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H16,0.0012487229737676,0.0002428941234331,0.0023067970814172,figures/E,61,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H16,0.0001199422336162,-0.0011322515544654,0.0013704729465533,figures/E,62,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H16,0.0014639588323872,4.001752222513098e-05,0.0036729769070904,figures/E,63,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H16,0.0008595090272425,0.0004910348576061,0.0012419619663123,figures/E,64,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H16,0.000489295720428,-1.9221724768384425e-05,0.0011853133750101,figures/E,65,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H16,-3.452737046303507e-05,-0.0006162759446244,0.0004357703168012,figures/E,66,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H16,0.0003804863066146,9.611689216741632e-05,0.0007392957109788,figures/E,67,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H16,0.000102277157366,-0.0002490749848589,0.0004624604965638,figures/E,68,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H16,3.174634336626292e-05,-0.0001322160724793,0.0001904170757736,figures/E,69,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H16,-0.0001496691790816,-0.0006251650058756,0.0001597639906685,figures/E,70,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H16,0.0002924851394554,0.0001118100544873,0.0005220064460624,figures/E,71,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H32,0.0929655230024307,0.0802885742325578,0.1061155114505982,figures/E,72,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H32,0.2371691657509815,0.2138787130232648,0.260433301185296,figures/E,73,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H32,0.2757968808987621,0.2439438113455233,0.3057456957136066,figures/E,74,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H32,0.2569197878224427,0.2331587002464938,0.2833230671882267,figures/E,75,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H32,0.2313202864679031,0.2109188344926962,0.2542935599453017,figures/E,76,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H32,0.2268431034349164,0.2096649928249978,0.248401958909155,figures/E,77,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H32,0.2388700717560531,0.2123790816726107,0.2652647550599916,figures/E,78,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H32,0.2191788692760914,0.1927365729229369,0.2418039933310511,figures/E,79,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H32,0.2287092659802643,0.2151619604996131,0.2423754039786293,figures/E,80,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H32,0.2254934437352709,0.2032095511740478,0.2498829841091664,figures/E,81,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H32,0.2200987937415316,0.2057996785331987,0.2348414613700795,figures/E,82,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H32,0.2242000333401618,0.2025226342265598,0.2460108054009679,figures/E,83,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H32,0.2170894642962895,0.1940076099499943,0.2431907898569685,figures/E,84,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H32,0.2252696014109904,0.2032814837287502,0.2446853425122468,figures/E,85,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H32,0.2152532010487549,0.1934748425655834,0.2431836899351351,figures/E,86,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H32,0.2140286303415378,0.2023553168642816,0.2268057020242637,figures/E,87,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H32,0.2281057321628083,0.2067802300482097,0.2503361688924891,figures/E,88,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H32,0.1828035662148465,0.1661436644601269,0.1993599948379874,figures/E,89,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H32,0.1460234366433185,0.1320569218644935,0.1607287862256745,figures/E,90,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H32,0.0609892209624996,0.0524705391253268,0.0688374410567343,figures/E,91,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H32,0.0213493737691405,0.0189316588463651,0.0238279962863057,figures/E,92,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H32,0.0151583717036513,0.0122921897570024,0.0181699711769035,figures/E,93,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H32,0.0054415089207616,0.0030325860515343,0.0087256425216607,figures/E,94,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H32,0.0049954159552906,0.0021168156381188,0.0091001513924792,figures/E,95,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H32,0.0029829551474824,0.0008938251996113,0.0060473780137326,figures/E,96,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H32,0.0021689307908317,0.0008792975757157,0.0036787082823364,figures/E,97,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H32,0.0020555610338942,0.0014877526918872,0.0026111440605076,figures/E,98,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H32,0.0007211813159255,-5.779063155900078e-05,0.0015859652991323,figures/E,99,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H32,0.0012039510791283,0.0001826744763932,0.0023477351155099,figures/E,100,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H32,0.0018569016003891,0.0002577994075115,0.0043494038216005,figures/E,101,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H32,0.0023192656703419,0.000375367413846,0.0058266688850092,figures/E,102,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H32,0.001343880339751,0.0001672969013812,0.0030907203702415,figures/E,103,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H32,0.0006360657262817,0.0001308531309297,0.001319155457534,figures/E,104,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H32,0.0008487662025253,0.0002741354977237,0.001503839466855,figures/E,105,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H32,0.0009701039499198,-6.750095336855436e-06,0.0024231449756874,figures/E,106,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H64,0.0685994707814088,0.0583822271421246,0.0815019045291568,figures/E,107,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H64,0.2650057678874615,0.2500198516026351,0.2820401117166217,figures/E,108,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H64,0.2604415668289515,0.2307129290569397,0.2856768916293529,figures/E,109,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H64,0.2156976622313698,0.1936651236862865,0.2355276509912047,figures/E,110,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H64,0.1719518619955101,0.1559915718563075,0.1879838782918317,figures/E,111,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H64,0.1543624580660607,0.1369736987184054,0.1724247782159563,figures/E,112,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H64,0.1555154393541634,0.1421339992841361,0.1678445183575101,figures/E,113,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H64,0.144784060003459,0.128131734710047,0.1611052332042648,figures/E,114,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H64,0.1523158631651172,0.1360157064181136,0.1693401470237424,figures/E,115,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H64,0.1446516418387474,0.1243536360268195,0.1673471611277453,figures/E,116,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H64,0.1433903862647019,0.1337507357127674,0.1545567548989316,figures/E,117,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H64,0.1518567375844176,0.1373419575615584,0.1680284692505529,figures/E,118,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H64,0.1357301407163887,0.1220709359341556,0.1490448782228848,figures/E,119,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H64,0.1505051748931231,0.1386026923576621,0.162954249796377,figures/E,120,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H64,0.1451303375801244,0.1292574644660206,0.1623251011966958,figures/E,121,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H64,0.1430795068350339,0.1272501036716919,0.1566891139015638,figures/E,122,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H64,0.1578416266525794,0.1379751034027398,0.1788121938179193,figures/E,123,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H64,0.1337403462654427,0.1148775561258459,0.1569634748670221,figures/E,124,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H64,0.0997646414069001,0.0848588085149323,0.1154241652631519,figures/E,125,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H64,0.0459050178430726,0.0386678756056384,0.053053241667771,figures/E,126,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H64,0.0219405304361056,0.0137957517884511,0.0307892534003462,figures/E,127,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H64,0.0208007918403677,0.0107716656328777,0.03224717863031,figures/E,128,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H64,0.0111630131410921,0.0053194180815143,0.0180366230318357,figures/E,129,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H64,0.0088309542206565,0.0036823402385306,0.014644512900755,figures/E,130,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H64,0.006661331391356,0.0024964956584832,0.0118527388978195,figures/E,131,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H64,0.0069009400295164,0.0016153856518654,0.0140169199797558,figures/E,132,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H64,0.0051993015952434,0.0011533782840526,0.0104391185576547,figures/E,133,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H64,0.0123970543619016,0.0025673004472903,0.0243611634984492,figures/E,134,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H64,0.0072098303528365,0.0014950127098613,0.0147208503601618,figures/E,135,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H64,0.0071655644835805,0.0005623598360242,0.0149418008300763,figures/E,136,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H64,0.0114169785292395,0.0039340232648447,0.0207831245703639,figures/E,137,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H64,0.006507540734107,0.0021700221319107,0.0114033917031224,figures/E,138,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H64,0.0056499855770694,0.0009507045415143,0.0123656843678011,figures/E,139,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H64,0.0049336482634621,0.0009953131841324,0.0105544559426643,figures/E,140,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H64,0.0069745871015576,0.0014573946749634,0.0137553995404807,figures/E,141,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H128,0.0458178050350812,0.0423510847660404,0.0499027685279438,figures/E,142,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H128,0.2393013156302848,0.2033028300552066,0.2807341317830178,figures/E,143,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H128,0.2170863874477526,0.2066915178037306,0.2285314232980153,figures/E,144,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H128,0.1418608751148035,0.1291706194519155,0.1540659687153426,figures/E,145,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H128,0.11364711399828,0.1058766455539452,0.1217779820513069,figures/E,146,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H128,0.1149613147215828,0.1014924713251144,0.1257348975923548,figures/E,147,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H128,0.1127843489032439,0.1002045174667718,0.1255462790768615,figures/E,148,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H128,0.0939935008564939,0.0800802449104602,0.1091656113434963,figures/E,149,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H128,0.094845410059609,0.0828405408362571,0.107484437410861,figures/E,150,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H128,0.083639435939112,0.0727254007298073,0.0934363878637512,figures/E,151,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H128,0.0856965679171278,0.0758438587721283,0.0963255558174017,figures/E,152,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H128,0.086536395652978,0.0778270632794221,0.0960392829558361,figures/E,153,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H128,0.0847579440270976,0.072623876851097,0.0976413384396331,figures/E,154,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H128,0.090730534722127,0.0788136778913349,0.1035060358253373,figures/E,155,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H128,0.0763818278249647,0.0629739125449528,0.0902402481496489,figures/E,156,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H128,0.0836338225281926,0.0728240907654524,0.094914603453421,figures/E,157,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H128,0.0928881848949857,0.0791807864022828,0.1076012724146575,figures/E,158,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H128,0.0741163370310947,0.0637061730181808,0.0854822810978198,figures/E,159,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H128,0.0570474996773223,0.0523012151272985,0.0630036541173772,figures/E,160,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H128,0.0203147871812419,0.0159514049468804,0.0250768946188568,figures/E,161,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H128,0.0139503716899116,0.0093249988835257,0.0191972959450003,figures/E,162,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H128,0.0120968318486671,0.0082146640342628,0.0165830497093025,figures/E,163,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H128,0.0073440854997879,0.0033996039514481,0.0120464982366218,figures/E,164,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H128,0.0071726904715109,0.0046977160187936,0.0097461992230221,figures/E,165,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H128,0.0048643013742734,0.0025229900874711,0.007715497478224,figures/E,166,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H128,0.0077213268262467,0.0046509093479972,0.0116435362655623,figures/E,167,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H128,0.0073797457876459,0.0034627412774432,0.0119426799223302,figures/E,168,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H128,0.0035491382695799,0.0008679411953602,0.006844958516588,figures/E,169,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H128,0.0025084151478029,0.0009531069705931,0.004615285487708,figures/E,170,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H128,0.0065660159963303,0.0033133086329994,0.0099607411742687,figures/E,171,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H128,0.0031849532552431,0.0012861261189708,0.0052740369666913,figures/E,172,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H128,0.0029046913033237,0.0008765132704208,0.0055225497731624,figures/E,173,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H128,0.0024857097728147,0.0007135327418011,0.0052525277019974,figures/E,174,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H128,0.0025391579796771,0.0011950128031284,0.0042611943243796,figures/E,175,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H128,0.0041907059031126,0.0014265448590602,0.0073833365867559,figures/E,176,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,2,H256,0.0251841918573717,0.0201522193628655,0.0304565941114178,figures/E,177,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,3,H256,0.1759246558849873,0.1531773250599933,0.201757585100449,figures/E,178,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,4,H256,0.1677841611769366,0.1492164494280057,0.1897277577774224,figures/E,179,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,5,H256,0.1066294167845398,0.0924280254696149,0.1244291435763919,figures/E,180,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,6,H256,0.0826859305177007,0.0688435831299961,0.096050753776454,figures/E,181,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,7,H256,0.0771634619953824,0.0645486950751962,0.088825585329862,figures/E,182,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,8,H256,0.0677765802067221,0.052540751561888,0.081808737359287,figures/E,183,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,9,H256,0.0757358735575303,0.0643855800403825,0.087646533522149,figures/E,184,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,10,H256,0.0611462518372362,0.051345129846776,0.0712324508175966,figures/E,185,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,11,H256,0.0645548823575961,0.058598940594091,0.0711474137153766,figures/E,186,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,12,H256,0.0551156896517276,0.0434483737723116,0.0654990223453881,figures/E,187,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,13,H256,0.0570344427191724,0.0419304152958833,0.0705752557245091,figures/E,188,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,14,H256,0.0555852759052432,0.0447831537561618,0.0686507935168412,figures/E,189,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,15,H256,0.0594740150905738,0.051522957702312,0.0683144913466566,figures/E,190,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,16,H256,0.055873084610232,0.0476632739486308,0.0667669582322652,figures/E,191,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,17,H256,0.0581408701678735,0.0468984788425767,0.068672992717024,figures/E,192,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,18,H256,0.0650170036791477,0.055575559282187,0.0752516533173507,figures/E,193,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,19,H256,0.0468386059859204,0.0392666101288699,0.0537105350565466,figures/E,194,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,20,H256,0.0323754298794769,0.0115277315377666,0.047097615286457,figures/E,195,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,21,H256,0.0232341658350339,0.0144093065021867,0.0320927825422809,figures/E,196,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,22,H256,0.0187568568016019,0.0135605067331683,0.0249362233612635,figures/E,197,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,23,H256,0.0089483618423509,-0.0004003637127904,0.0162483372602286,figures/E,198,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,24,H256,0.0113478515718899,0.0068486230132965,0.0157056675852449,figures/E,199,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,25,H256,0.0102632052499287,-0.0003218817256982,0.0187453147493062,figures/E,200,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,26,H256,0.0102830219050479,0.0060258421417052,0.0150713242297878,figures/E,201,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,27,H256,0.0124176961472178,0.0061445455926448,0.0183442303647555,figures/E,202,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,28,H256,0.0134913473438746,0.0057594836922744,0.0231825778378788,figures/E,203,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,29,H256,0.0164897950629523,0.0097355612807333,0.0239376360216355,figures/E,204,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,30,H256,0.0102803591173886,0.0035883503560486,0.016881969954495,figures/E,205,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,31,H256,0.0119203024336946,0.0057587370278434,0.0190540693494498,figures/E,206,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,32,H256,0.0040267830596819,-0.0033268728170061,0.0098822663182007,figures/E,207,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,33,H256,0.0069204947582167,-0.0025121869383628,0.0143498304969409,figures/E,208,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,34,H256,0.0058396728468393,0.0028665872312348,0.0091359901767253,figures/E,209,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,35,H256,0.0061067879104554,-0.0022408533818769,0.0148730617273022,figures/E,210,mean,1,direct
+Fig4,d,d   Recurrent noise stops after step 18,Excess loss,Sequence step,line,0.0,36,H256,0.00885155220896,0.0034406849287003,0.0152782141400557,figures/E,211,mean,1,direct

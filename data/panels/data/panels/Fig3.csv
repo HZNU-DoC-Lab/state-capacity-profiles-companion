@@ -1,0 +1,61 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,8,Mixed,0.5653578265217998,0.5571307802110588,0.5725412142139291,figures/A,26,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,16,Mixed,0.746349685546263,0.7325833790684821,0.760460101925512,figures/A,27,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,32,Mixed,0.9397664675878924,0.9283272134684049,0.9502324165702464,figures/A,28,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,64,Mixed,0.9969136259745286,0.9959470602794714,0.9977020512641092,figures/A,29,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,128,Mixed,0.9995073403672664,0.9993698146712848,0.999658069421713,figures/A,30,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,256,Mixed,0.969879362073559,0.9267781407466568,0.99978197297408,figures/A,31,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,8,Single,0.54850510330666,0.5360453881209031,0.5599542914221989,figures/A,32,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,16,Single,0.66995874113949,0.6418705194073425,0.6974826907275823,figures/A,33,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,32,Single,0.9001564312418807,0.8787540597388445,0.9203438272702998,figures/A,34,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,64,Single,0.9992250047563168,0.9987944146131634,0.999589998160878,figures/A,35,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,128,Single,0.9999749974211072,0.9999414126245688,1.0,figures/A,36,mean,1,direct
+Fig3,a,a   n-back performance,Balanced accuracy,Hidden units,line,0.5,256,Single,1.0,1.0,1.0,figures/A,37,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,8,Mixed,0.9936381948748088,0.9858032740173626,0.9988724809118268,figures/A,14,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,16,Mixed,0.99995745326365,0.9999355988093452,0.9999772391490094,figures/A,15,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,32,Mixed,0.9999799739776488,0.9999684774659344,0.9999914103190536,figures/A,16,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,64,Mixed,0.9999971382783884,0.9999914148351648,1.0,figures/A,17,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,128,Mixed,0.9999971485600228,0.9999914456800684,1.0,figures/A,18,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,256,Mixed,0.9844466765380656,0.9545195574699764,1.0,figures/A,19,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,8,Single,0.9999914013896948,0.9999772118726143,1.0,figures/A,20,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,16,Single,1.0,1.0,1.0,figures/A,21,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,32,Single,1.0,1.0,1.0,figures/A,22,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,64,Single,1.0,1.0,1.0,figures/A,23,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,128,Single,1.0,1.0,1.0,figures/A,24,mean,1,direct
+Fig3,b,b   Go/no-go performance,Balanced accuracy,Hidden units,line,0.5,256,Single,1.0,1.0,1.0,figures/A,25,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,8,Mixed,0.9709024855792276,0.9381206660347378,0.991941926513404,figures/A,2,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,16,Mixed,0.9999969980787704,0.9999909942363112,1.0,figures/A,3,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,32,Mixed,1.0,1.0,1.0,figures/A,4,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,64,Mixed,1.0,1.0,1.0,figures/A,5,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,128,Mixed,1.0,1.0,1.0,figures/A,6,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,256,Mixed,0.9806900960705044,0.9478418892134244,1.0,figures/A,7,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,8,Single,0.9958545444073522,0.987569504867879,1.0,figures/A,8,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,16,Single,1.0,1.0,1.0,figures/A,9,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,32,Single,1.0,1.0,1.0,figures/A,10,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,64,Single,1.0,1.0,1.0,figures/A,11,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,128,Single,1.0,1.0,1.0,figures/A,12,mean,1,direct
+Fig3,c,c   XOR performance,Balanced accuracy,Hidden units,line,0.5,256,Single,0.9005388228293502,0.8508161536184708,0.95040813330104,figures/A,13,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H8,0.5,0.5,0.5,figures/B,50,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H8,0.5,0.5,0.5,figures/B,51,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H8,0.5026493124841072,0.5010118742140129,0.5047364012987792,figures/B,52,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H8,0.5653578265217998,0.5571307802110588,0.5725412142139291,figures/B,53,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H16,0.5,0.5,0.5,figures/B,54,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H16,0.5,0.5,0.5,figures/B,55,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H16,0.5399718334653532,0.5321709286967484,0.5470729195031058,figures/B,56,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H16,0.746349685546263,0.7325833790684821,0.760460101925512,figures/B,57,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H32,0.5,0.5,0.5,figures/B,58,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H32,0.5,0.5,0.5,figures/B,59,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H32,0.6695745915068805,0.6593580324850306,0.6800943610929405,figures/B,60,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H32,0.9397664675878924,0.9283272134684049,0.9502324165702464,figures/B,61,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H64,0.5,0.5,0.5,figures/B,62,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H64,0.5071117263781225,0.503462532015198,0.5109540115632512,figures/B,63,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H64,0.8200413464104596,0.8080306467055761,0.8320970148487071,figures/B,64,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H64,0.9969136259745286,0.9959470602794714,0.9977020512641092,figures/B,65,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H128,0.5,0.5,0.5,figures/B,66,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H128,0.5531784633867113,0.5487732299279495,0.5578152013112263,figures/B,67,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H128,0.8667924420443599,0.8565108681547033,0.8768492404601581,figures/B,68,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H128,0.9995073403672664,0.9993698146712848,0.999658069421713,figures/B,69,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,50,H256,0.5,0.5,0.5,figures/B,70,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,200,H256,0.6000942524235973,0.5884109771685774,0.6105091927079959,figures/B,71,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,500,H256,0.8392424200362312,0.8326642320847522,0.8478161982206815,figures/B,72,mean,1,direct
+Fig3,d,d   Learning n-back across widths,Balanced accuracy,Optimizer update,line,0.5,1000,H256,0.969879362073559,0.9267781407466568,0.99978197297408,figures/B,73,mean,1,direct

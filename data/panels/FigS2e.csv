@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"n-back","Mixed",0.0180366448076963,-0.0053185928989465,0.0347806188869965,"sources/axis",136,"mean",1,"direct"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"n-back","Single",0.0230233750378332,0.0188889614935634,0.026250916615336,"sources/axis",328,"mean",1,"direct"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"Go/no-go","Mixed",0.0262481376751781,0.0159468170447692,0.0339764471331468,"sources/axis",88,"mean",1,"direct"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"Go/no-go","Single",0.0143559565668262,0.0118001872540666,0.0166157757919919,"sources/axis",264,"mean",1,"direct"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"XOR","Mixed",0.0206968923619437,-0.0011026045734065,0.0391697480708404,"sources/axis",40,"mean",1,"direct"
+"FigS2e","Fig2","c","c   Noise estimation","Reduction in absolute error","Held-out width","point",0,"XOR","Single",-0.249421982409015,-0.37883060791176,-0.112097806766621,"sources/axis",200,"mean",1,"direct"

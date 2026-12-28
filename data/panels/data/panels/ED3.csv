@@ -1,0 +1,49 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Recurrent,0.1302705670412807,0.1186653981625825,0.1427667568242729,sources/recovery,654,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Recurrent,0.193038269684252,0.1788983667750432,0.2093090912988663,sources/recovery,666,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Recurrent,0.1945029507796977,0.1839534592699063,0.2072257266403177,sources/recovery,678,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Recurrent,0.1279107531323172,0.1206268866404737,0.1370077708310406,sources/recovery,690,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Recurrent,0.0759577997547379,0.0673432924611377,0.084578646613932,sources/recovery,702,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Recurrent,0.0487704075254328,0.0413174802687562,0.055686622563277,sources/recovery,714,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Readout,0.0478930885402778,0.0457783574384174,0.0501268080062227,sources/recovery,798,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Readout,0.0477215872122459,0.0461122004720741,0.0493403956008039,sources/recovery,810,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Readout,0.0274652260776765,0.0263149671799473,0.0286839521289556,sources/recovery,822,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Readout,0.0095097212789751,0.008687101781586,0.0104203861870706,sources/recovery,834,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Readout,0.0037301406871111,0.0033767317378572,0.0040749785553728,sources/recovery,846,mean,1,direct
+ED3,a,a   n-back withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Readout,0.0030996143641109,0.002447135523511,0.0040548187622856,sources/recovery,858,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Recurrent,0.1564558655808591,0.1382794106202371,0.1736315848535677,sources/recovery,366,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Recurrent,0.0731010971151717,0.0645858044272586,0.0809497110613379,sources/recovery,378,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Recurrent,0.031015671526464,0.0268490717062558,0.0352522398356356,sources/recovery,390,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Recurrent,0.0130971610758077,0.0108823226074567,0.0154850023320793,sources/recovery,402,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Recurrent,0.0065483386748949,0.0051879283954066,0.0082813784056897,sources/recovery,414,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Recurrent,0.0061005293480438,0.0040664639894007,0.009186503793233,sources/recovery,426,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Readout,0.0219537492545529,0.0195236015878478,0.0249460159580246,sources/recovery,510,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Readout,0.0069644238378462,0.0062910343366625,0.0077093423724834,sources/recovery,522,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Readout,0.0020490801545115,0.0018377205858695,0.0022457176130644,sources/recovery,534,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Readout,0.0005696944208241,0.0004915062660056,0.0006575569683834,sources/recovery,546,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Readout,0.00020461925721,0.0001912381042807,0.0002168573014871,sources/recovery,558,mean,1,direct
+ED3,b,b   Go/no-go withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Readout,0.0006644074709521,0.0001645768939825,0.0014392260668874,sources/recovery,570,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Recurrent,0.2819444184324522,0.2505845036358026,0.3138188641195623,sources/recovery,78,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Recurrent,0.1928205161631588,0.1765966331805441,0.2089266953221049,sources/recovery,90,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Recurrent,0.142622182635655,0.1245644948968352,0.1583043503668327,sources/recovery,102,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Recurrent,0.0900413626762261,0.0736281262621173,0.1069223648650207,sources/recovery,114,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Recurrent,0.0717056719793989,0.0625205937660802,0.0811260853576111,sources/recovery,126,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Recurrent,0.0482692365040279,0.0368507862855616,0.0584868766862865,sources/recovery,138,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,8,Readout,0.0269614105193474,0.023494162778173,0.0306377176753921,sources/recovery,222,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,16,Readout,0.0066699231016873,0.0059056617718426,0.0074577858451096,sources/recovery,234,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,32,Readout,0.00239876746232,0.0019110478613664,0.0030213920459452,sources/recovery,246,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,64,Readout,0.0004876904351155,0.0003974712168501,0.0006014583821018,sources/recovery,258,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,128,Readout,0.0002324713927831,0.0001874172204724,0.0002969503046339,sources/recovery,270,mean,1,direct
+ED3,c,c   XOR withdrawal,Benefit (NLL),Hidden units,line,0.0,256,Readout,0.0006482453190217,0.0001891285298964,0.001272162585131,sources/recovery,282,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,8,Mixed,0.1302705670412807,0.1186653981625825,0.1427667568242729,sources/recovery,654,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,16,Mixed,0.193038269684252,0.1788983667750432,0.2093090912988663,sources/recovery,666,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,32,Mixed,0.1945029507796977,0.1839534592699063,0.2072257266403177,sources/recovery,678,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,64,Mixed,0.1279107531323172,0.1206268866404737,0.1370077708310406,sources/recovery,690,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,128,Mixed,0.0759577997547379,0.0673432924611377,0.084578646613932,sources/recovery,702,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,256,Mixed,0.0487704075254328,0.0413174802687562,0.055686622563277,sources/recovery,714,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,8,Single,0.0217344334425861,0.0189282291106345,0.0242732010686567,sources/recovery,2382,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,16,Single,0.0495437728084411,0.042171095547842,0.0582908626485834,sources/recovery,2394,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,32,Single,0.0749186581693285,0.0703034127759371,0.0792550741333609,sources/recovery,2406,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,64,Single,0.0508892377490638,0.0462635799481663,0.0559187255449986,sources/recovery,2418,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,128,Single,0.0255943157331898,0.0231287572695891,0.028106623846857,sources/recovery,2430,mean,1,direct
+ED3,d,d   Training design and withdrawal,Benefit (NLL),"Hidden units, n-back",line,0.0,256,Single,0.0203219545356972,0.0175208057611692,0.0228369647589871,sources/recovery,2442,mean,1,direct

@@ -1,0 +1,6 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"Fig2d","Fig2","a","a   Transfer across training conditions","Balanced accuracy","Behaviour and activity","point",0.5,"Seed","n-back",58.5069444444444,57.650462962963,59.4560185185185,"figures/G",14,"mean",1,"direct"
+"Fig2d","Fig2","a","a   Transfer across training conditions","Balanced accuracy","Behaviour and activity","point",0.5,"Arch.","n-back",57.6273148148148,56.9560185185185,58.2638888888889,"figures/G",12,"mean",1,"direct"
+"Fig2d","Fig2","a","a   Transfer across training conditions","Balanced accuracy","Behaviour and activity","point",0.5,"Width","n-back",56.923225308642,55.9817226080247,57.8703703703704,"figures/G",16,"mean",1,"direct"
+"Fig2d","Fig2","a","a   Transfer across training conditions","Balanced accuracy","Behaviour and activity","point",0.5,"Task","n-back",50.7986111111111,49.8376736111111,51.9215856481481,"figures/G",15,"mean",1,"direct"
+"Fig2d","Fig2","a","a   Transfer across training conditions","Balanced accuracy","Behaviour and activity","point",0.5,"Reverse","n-back",48.587962962963,45.7173032407407,51.3776041666667,"figures/G",13,"mean",1,"direct"

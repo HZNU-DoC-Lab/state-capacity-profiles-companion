@@ -1,0 +1,6 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"Fig2c","Fig1","b","b   Information in the fingerprint","Balanced accuracy","Held-out seed","point",0.5,"Full","Estimate",82.8703703703704,,,"o:AI-legacy/ablation","92,93,94","ba",1,"mean"
+"Fig2c","Fig1","b","b   Information in the fingerprint","Balanced accuracy","Held-out seed","point",0.5,"Size","Estimate",80.0925925925926,,,"o:AI-legacy/ablation","47,48,49","ba",1,"mean"
+"Fig2c","Fig1","b","b   Information in the fingerprint","Balanced accuracy","Held-out seed","point",0.5,"Size|removed","Estimate",66.2037037037037,,,"o:AI-legacy/ablation","77,78,79","ba",1,"mean"
+"Fig2c","Fig1","b","b   Information in the fingerprint","Balanced accuracy","Held-out seed","point",0.5,"Action","Estimate",50,,,"o:AI-legacy/ablation","2,3,4","ba",1,"mean"
+"Fig2c","Fig1","b","b   Information in the fingerprint","Balanced accuracy","Held-out seed","point",0.5,"Action +|activity","Estimate",57.8703703703704,,,"o:AI-legacy/ablation","62,63,64","ba",1,"mean"

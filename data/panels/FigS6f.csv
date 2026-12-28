@@ -1,0 +1,5 @@
+"figure_panel","label","series","value","low","high","n","holm"
+"FigS6f","Choice, 8B","Estimate",11,,,13,
+"FigS6f","Choice, 70B","Estimate",10,,,13,
+"FigS6f","Accuracy, 8B","Estimate",0,,,16,
+"FigS6f","Accuracy, 70B","Estimate",0,,,16,

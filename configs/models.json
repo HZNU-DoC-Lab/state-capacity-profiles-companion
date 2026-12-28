@@ -1,0 +1,36 @@
+{
+  "min": {
+    "repo": "marcelbinz/Llama-3.1-Minitaur-8B-adapter",
+    "revision": "e5e887ee5bc55fad49f035cba673e342de769470",
+    "weights": {
+      "adapter_model.safetensors": "f9b9ca5c27e8224a447a8cb77c91d61c44ec09c21e5edff0b068670c174e8056"
+    }
+  },
+  "cen": {
+    "repo": "marcelbinz/Llama-3.1-Centaur-70B-adapter",
+    "revision": "159600db8be99dc183c289923148dfd96cbd8e07",
+    "weights": {
+      "adapter_model.safetensors": "e2c82498b271d79605700fe51261c9f83a216032b66efc2cf239a51a41cb0475"
+    }
+  },
+  "u8": {
+    "repo": "unsloth/Meta-Llama-3.1-8B-bnb-4bit",
+    "revision": "70d37f62f4f475a5a42dbbd5b7aad38f420e0960",
+    "weights": {
+      "model.safetensors": "aa838c03b42f11bdd06d74c5553bb294c2ad1624a5cf1152dbdf00eeebf42684",
+      "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+    }
+  },
+  "u70": {
+    "repo": "unsloth/Meta-Llama-3.1-70B-bnb-4bit",
+    "revision": "a009b8db2439814febe725486a5ed388f12a8744",
+    "weights": {
+      "model-00001-of-00006.safetensors": "59f3d9a3bd54c6c142e2a639298c578686303fd184fde02fa8aa523af2fed521",
+      "model-00002-of-00006.safetensors": "239273f7e679cc0becb96f9eb8df4cdb1531d50a2680b7b744ee551b7fb5eea4",
+      "model-00003-of-00006.safetensors": "6fc88f338d8599fb8b5974e231f66e791a43041a86b3605d8ffa26018a926638",
+      "model-00004-of-00006.safetensors": "e02775f1859e8af9a601321fe0d5e6e4c2d277715d2bb69b0f71c258d1e496f2",
+      "model-00005-of-00006.safetensors": "a570a22176751a70a7a4370aab7bc4e805f8d5c45a25612ba46744b704346dad",
+      "model-00006-of-00006.safetensors": "b5ed77896ad812d2bbbbba668c80911b81af170eb33bdcbfc412b514646ea521"
+    }
+  }
+}

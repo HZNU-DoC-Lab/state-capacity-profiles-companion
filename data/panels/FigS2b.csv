@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"RNN","Global",-0.0229243435135125,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","12","spearman_rho_old",1,"direct"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"RNN","Training fold",0.730304086216186,,,"o:AI-legacy/hybrid_fold","13","spearman_rho",1,"direct"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"GRU","Global",0.298016465675663,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","4","spearman_rho_old",1,"direct"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"GRU","Training fold",0.422462901891874,,,"o:AI-legacy/hybrid_fold","5","spearman_rho",1,"direct"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"LSTM","Global",-0.0196494372972964,,,"o:AI-legacy/architecture_hybrid_recovery_results_compare","8","spearman_rho_old",1,"direct"
+"FigS2b","Fig1","d","d   Ranking capacity","Spearman correlation","","point",0,"LSTM","Training fold",0.337315340270256,,,"o:AI-legacy/hybrid_fold","9","spearman_rho",1,"direct"

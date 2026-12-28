@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"RNN","Pair",91.6666666666667,,,"o:AI-legacy/architecture_perturbation_gate_results_compare","25","balanced_accuracy_now",1,"direct"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"RNN","Architecture",83.3333333333333,,,"o:AI-legacy/leave_one_architecture_gate_results_compare","7","balanced_accuracy_now",1,"direct"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"GRU","Pair",94.4444444444444,,,"o:AI-legacy/architecture_perturbation_gate_results_compare","9","balanced_accuracy_now",1,"direct"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"GRU","Architecture",76.3888888888889,,,"o:AI-legacy/leave_one_architecture_gate_results_compare","3","balanced_accuracy_now",1,"direct"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"LSTM","Pair",91.6666666666667,,,"o:AI-legacy/architecture_perturbation_gate_results_compare","17","balanced_accuracy_now",1,"direct"
+"Fig2b","Fig1","a","a   Matched intervention pairs","Balanced accuracy","","point",0.5,"LSTM","Architecture",90.2777777777778,,,"o:AI-legacy/leave_one_architecture_gate_results_compare","5","balanced_accuracy_now",1,"direct"

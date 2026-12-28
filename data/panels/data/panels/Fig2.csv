@@ -1,0 +1,40 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Seed,n-back,0.5850694444444444,0.5765046296296296,0.5945601851851852,figures/G,14,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Arch.,n-back,0.5762731481481482,0.5695601851851853,0.5826388888888888,figures/G,12,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Width,n-back,0.5692322530864198,0.5598172260802469,0.5787037037037036,figures/G,16,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Task,n-back,0.507986111111111,0.498376736111111,0.5192158564814814,figures/G,15,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Reverse,n-back,0.4858796296296296,0.4571730324074073,0.5137760416666667,figures/G,13,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Seed,Go/no-go,0.5864567031820552,0.5813640698356808,0.591725352112676,figures/G,9,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Arch.,Go/no-go,0.576812728221179,0.5732638888888889,0.5803002331116328,figures/G,7,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Width,Go/no-go,0.5595267900558982,0.5553418021954233,0.5634995865583486,figures/G,11,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Task,Go/no-go,0.587498369848722,0.5821632922535211,0.5923024256651017,figures/G,10,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Reverse,Go/no-go,0.5559160052910053,0.549077380952381,0.5622719080687832,figures/G,8,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Seed,XOR,0.5904154896421845,0.5847429868957942,0.5959941933458882,figures/G,4,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Arch.,XOR,0.5870750941619585,0.5839961844789705,0.5902928927338356,figures/G,2,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Width,XOR,0.555363242516092,0.5453669648352949,0.5662728285727368,figures/G,6,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Task,XOR,0.5890983992467043,0.580740220888261,0.5965769479755179,figures/G,5,mean,1,direct
+Fig2,a,a   Transfer across training conditions,Balanced accuracy,Behaviour and activity,point,0.5,Reverse,XOR,0.5587188697318007,0.5454077266922095,0.5711297493614303,figures/G,3,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Full,n-back,0.7589506172839505,0.7414139660493828,0.7748659336419753,sources/classification,159,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Width,n-back,0.5,0.5,0.5,sources/classification,163,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action,n-back,0.516454475308642,0.5127309992283949,0.5201581790123455,sources/classification,158,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action +|activity,n-back,0.5692322530864198,0.5598172260802469,0.5787037037037036,sources/classification,160,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Full,Go/no-go,0.7245875134172056,0.7178536287217715,0.732557320175464,sources/classification,129,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Width,Go/no-go,0.5,0.5,0.5,sources/classification,133,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action,Go/no-go,0.4963861380902907,0.4911013868289567,0.5060697800655993,sources/classification,128,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action +|activity,Go/no-go,0.5595267900558982,0.5553418021954233,0.5634995865583486,sources/classification,130,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Full,XOR,0.7325786817199764,0.7274604072901996,0.7377591401143792,sources/classification,99,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Width,XOR,0.5,0.5,0.5,sources/classification,103,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action,XOR,0.4998553160831364,0.494580006306448,0.5097145201569804,sources/classification,98,mean,1,direct
+Fig2,b,b   Dependence on feature choice,Balanced accuracy,Held-out width,point,0.5,Action +|activity,XOR,0.555363242516092,0.5453669648352949,0.5662728285727368,sources/classification,100,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,n-back,Mixed,0.0180366448076963,-0.0053185928989465,0.0347806188869965,sources/axis,136,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,n-back,Single,0.0230233750378332,0.0188889614935634,0.026250916615336,sources/axis,328,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,Go/no-go,Mixed,0.0262481376751781,0.0159468170447692,0.0339764471331468,sources/axis,88,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,Go/no-go,Single,0.0143559565668262,0.0118001872540666,0.0166157757919919,sources/axis,264,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,XOR,Mixed,0.0206968923619437,-0.0011026045734065,0.0391697480708404,sources/axis,40,mean,1,direct
+Fig2,c,c   Noise estimation,Reduction in absolute error,Held-out width,point,0.0,XOR,Single,-0.2494219824090152,-0.3788306079117604,-0.1120978067666207,sources/axis,200,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,n-back,Mixed,0.0607479423356589,0.0438152542391877,0.0744266648250626,sources/axis,132,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,n-back,Single,0.0701447770493334,0.0621239526382279,0.0781484816042111,sources/axis,324,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,Go/no-go,Mixed,0.0400750863288402,0.0328034897252649,0.0468186975499464,sources/axis,84,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,Go/no-go,Single,0.0501597525404571,0.047655714752716,0.0523791097438585,sources/axis,260,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,XOR,Mixed,0.0460746889346989,0.0291799156519053,0.0598651693575676,sources/axis,36,mean,1,direct
+Fig2,d,d   Width estimation,Reduction in absolute error,Held-out width,point,0.0,XOR,Single,0.029180009721182,0.010632721373621,0.0455472301785818,sources/axis,196,mean,1,direct

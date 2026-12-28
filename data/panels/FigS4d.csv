@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"None","Geometry",0.598752073998439,,,"o:partial",2,"rho",1,"direct"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"Width","Geometry",0.169003125590541,0.0969820827694402,0.229262000838313,"o:partial",3,"rho",1,"direct"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"Width, source,|task","Geometry",0.0840683420923521,-0.0013544516121342,0.166114984601369,"o:partial",4,"rho",1,"direct"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"None","Dimension",0.380936702604868,,,"o:partial",5,"rho",1,"direct"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"Width","Dimension",-0.0166254903844889,-0.0577313391760815,0.0282985336177711,"o:partial",6,"rho",1,"direct"
+"FigS4d","ED4","a","a   Association with capacity","Rank correlation","Adjustment","point",0,"Width, source,|task","Dimension",-0.0391644750849448,-0.0785044400719257,0.007360335964534,"o:partial",7,"rho",1,"direct"

@@ -1,0 +1,8 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H8","Estimate",-3.94585393070986,-4.43841724607414,-3.35930827817183,"figures/I",2,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H16","Estimate",-9.12837485019384,-10.0282415020397,-8.11590059598009,"figures/I",3,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H32","Estimate",-2.62262307328597,-2.97662711663945,-2.33561837872895,"figures/I",4,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H64","Estimate",-0.04589599619987,-0.14805411504071,0.03573287515269,"figures/I",5,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H128","Estimate",0.01678714427785,0.0031999194592888,0.03027972244362,"figures/I",6,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"H256","Estimate",0.17002241988409,0.01053608956136,0.47102903336015,"figures/I",7,"mean",100,"direct"
+"FigS4g","Fig6","d","d   Load cost across systems","Accuracy change (pp)","3-back minus 1-back","point",0,"Human","Estimate",-16.1153846153846,-17.7692307692308,-14.5384615384615,"figures/I",8,"mean",100,"direct"

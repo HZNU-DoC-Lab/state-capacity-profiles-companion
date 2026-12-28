@@ -1,0 +1,9 @@
+[project]
+name = "state-capacity-profiles-companion"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "State–Capacity Profiles"
+authors = [{name = "HZNU-DoC-Lab"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]

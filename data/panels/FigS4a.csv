@@ -1,0 +1,3 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS4a","Fig6","a","a   Human load contrasts","Accuracy change (pp)","","point",0,"Warsaw|3 vs 1","Estimate",-16.1153846153846,-17.7692307692308,-14.5384615384615,"figures/H",2,"mean",100,"direct"
+"FigS4a","Fig6","a","a   Human load contrasts","Accuracy change (pp)","","point",0,"Toronto|2 vs 1","Estimate",-11.4572944636236,-13.9118958573072,-9.2192734305076,"figures/H",3,"mean",100,"direct"

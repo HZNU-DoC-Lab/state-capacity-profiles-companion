@@ -1,0 +1,34 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    69,
+    101,
+    117,
+    133,
+    149,
+    165
+  ],
+  "widths": [
+    8,
+    32
+  ],
+  "updates": 1000,
+  "marks": [
+    50,
+    200,
+    500,
+    1000
+  ],
+  "training_rng": "seed+8",
+  "evaluation_rng": "seed+1000",
+  "validation_rng": "seed+2000",
+  "noise_rng": "seed+3000",
+  "match_accuracy": 0.2,
+  "seed_bootstrap": 2000,
+  "bootstrap_seed": 20260610,
+  "permutation_limit": 300,
+  "protected": false
+}

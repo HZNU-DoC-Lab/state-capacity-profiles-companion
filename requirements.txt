@@ -1,0 +1,4 @@
+# Used for figure generation only. Python 3.12.
+matplotlib==3.8.2
+numpy==1.26.4
+Pillow==12.1.0

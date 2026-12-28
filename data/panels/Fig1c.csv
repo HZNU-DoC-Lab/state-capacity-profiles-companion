@@ -1,0 +1,5 @@
+"figure_panel","label","series","value","low","high","n","holm"
+"Fig1c","Exact match","Digit span",1.74290025458945,0.83190909118195,2.62677399923471,395,0.0024987506246874
+"Fig1c","Exact match","Go stability",2.04938116660569,1.02064030830217,2.96662586219855,395,
+"Fig1c","Linear adjustment","Digit span",1.89315218121951,0.95989009193041,2.74540368284104,397,
+"Fig1c","Linear adjustment","Go stability",1.89284342118037,0.94478251376214,2.82544064275914,397,

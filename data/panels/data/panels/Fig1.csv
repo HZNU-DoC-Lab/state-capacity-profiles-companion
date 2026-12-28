@@ -1,0 +1,24 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,RNN,Pair,0.9166666666666669,,,o:AI-legacy/architecture_perturbation_gate_results_compare,25,balanced_accuracy_now,1,direct
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,RNN,Architecture,0.8333333333333333,,,o:AI-legacy/leave_one_architecture_gate_results_compare,7,balanced_accuracy_now,1,direct
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,GRU,Pair,0.9444444444444444,,,o:AI-legacy/architecture_perturbation_gate_results_compare,9,balanced_accuracy_now,1,direct
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,GRU,Architecture,0.7638888888888888,,,o:AI-legacy/leave_one_architecture_gate_results_compare,3,balanced_accuracy_now,1,direct
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,LSTM,Pair,0.9166666666666669,,,o:AI-legacy/architecture_perturbation_gate_results_compare,17,balanced_accuracy_now,1,direct
+Fig1,a,a   Matched intervention pairs,Balanced accuracy,,point,0.5,LSTM,Architecture,0.9027777777777778,,,o:AI-legacy/leave_one_architecture_gate_results_compare,5,balanced_accuracy_now,1,direct
+Fig1,b,b   Information in the fingerprint,Balanced accuracy,Held-out seed,point,0.5,Full,Estimate,0.8287037037037037,,,o:AI-legacy/ablation,"92,93,94",ba,1,mean
+Fig1,b,b   Information in the fingerprint,Balanced accuracy,Held-out seed,point,0.5,Size,Estimate,0.8009259259259259,,,o:AI-legacy/ablation,"47,48,49",ba,1,mean
+Fig1,b,b   Information in the fingerprint,Balanced accuracy,Held-out seed,point,0.5,Size|removed,Estimate,0.6620370370370371,,,o:AI-legacy/ablation,"77,78,79",ba,1,mean
+Fig1,b,b   Information in the fingerprint,Balanced accuracy,Held-out seed,point,0.5,Action,Estimate,0.5,,,o:AI-legacy/ablation,"2,3,4",ba,1,mean
+Fig1,b,b   Information in the fingerprint,Balanced accuracy,Held-out seed,point,0.5,Action +|activity,Estimate,0.5787037037037037,,,o:AI-legacy/ablation,"62,63,64",ba,1,mean
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,RNN,Global,0.5067258201148396,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,13,spearman_rho_old,1,direct
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,RNN,Training fold,0.8773163452734537,,,o:AI-legacy/hybrid_fold,12,spearman_rho,1,direct
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,GRU,Global,0.1172276151011942,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,5,spearman_rho_old,1,direct
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,GRU,Training fold,0.507986332105175,,,o:AI-legacy/hybrid_fold,4,spearman_rho,1,direct
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,LSTM,Global,0.0668071354877773,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,9,spearman_rho_old,1,direct
+Fig1,c,c   Ranking state intensity,Spearman correlation,,point,0.0,LSTM,Training fold,0.3756325731199557,,,o:AI-legacy/hybrid_fold,8,spearman_rho,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,RNN,Global,-0.0229243435135125,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,12,spearman_rho_old,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,RNN,Training fold,0.7303040862161859,,,o:AI-legacy/hybrid_fold,13,spearman_rho,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,GRU,Global,0.2980164656756633,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,4,spearman_rho_old,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,GRU,Training fold,0.4224629018918744,,,o:AI-legacy/hybrid_fold,5,spearman_rho,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,LSTM,Global,-0.0196494372972964,,,o:AI-legacy/architecture_hybrid_recovery_results_compare,8,spearman_rho_old,1,direct
+Fig1,d,d   Ranking capacity,Spearman correlation,,point,0.0,LSTM,Training fold,0.3373153402702563,,,o:AI-legacy/hybrid_fold,9,spearman_rho,1,direct

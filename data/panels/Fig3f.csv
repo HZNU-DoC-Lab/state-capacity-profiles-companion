@@ -1,0 +1,6 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"Fig3f","Fig5","c","c   Load contrast in the benefit slope","Change per doubling","3-back minus 1-back","point",0,"RNN","Estimate",5.7014865964268,2.5863812714412,9.5756540434766,"sources/interactions",291,"mean",1,"direct"
+"Fig3f","Fig5","c","c   Load contrast in the benefit slope","Change per doubling","3-back minus 1-back","point",0,"GRU","Estimate",14.7164512351652,8.4642928811211,20.0055563561733,"sources/interactions",211,"mean",1,"direct"
+"Fig3f","Fig5","c","c   Load contrast in the benefit slope","Change per doubling","3-back minus 1-back","point",0,"LSTM","Estimate",10.6519029322212,3.4240055847597,17.3746479303368,"sources/interactions",251,"mean",1,"direct"
+"Fig3f","Fig5","c","c   Load contrast in the benefit slope","Change per doubling","3-back minus 1-back","point",0,"Mixed","Estimate",10.3566135879377,7.4494112044305,13.2091389608266,"sources/interactions",171,"mean",1,"direct"
+"Fig3f","Fig5","c","c   Load contrast in the benefit slope","Change per doubling","3-back minus 1-back","point",0,"Single","Estimate",3.2668300179686,2.0971690001635,4.3969279443115,"sources/interactions",811,"mean",1,"direct"

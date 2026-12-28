@@ -1,0 +1,91 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H8,0.5,0.5,0.5,figures/B,74,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H8,0.5,0.5,0.5,figures/B,75,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H8,0.5037962323184503,0.5008406357162833,0.5078278326746363,figures/B,76,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H8,0.6179474695987996,0.6021967125913259,0.6301482589032898,figures/B,77,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H16,0.5,0.5,0.5,figures/B,78,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H16,0.5,0.5,0.5,figures/B,79,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H16,0.5501622529641346,0.5402037075810419,0.5603644365700312,figures/B,80,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H16,0.8643692800004983,0.852512346541359,0.8773324674096151,figures/B,81,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H32,0.5,0.5,0.5,figures/B,82,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H32,0.5,0.5,0.5,figures/B,83,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H32,0.728724631517407,0.7137879927194597,0.7447766841575437,figures/B,84,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H32,0.967740343398284,0.9548659406575888,0.9791464727851148,figures/B,85,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H64,0.5,0.5,0.5,figures/B,86,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H64,0.5073625052261259,0.5039615446497159,0.5107535546609866,figures/B,87,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H64,0.8489922690243394,0.8358905028260849,0.8611578176774682,figures/B,88,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H64,0.9971382344405736,0.99657687509722,0.9977252803338844,figures/B,89,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H128,0.5,0.5,0.5,figures/B,90,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H128,0.5622542236488173,0.5548596668728354,0.5680322881143395,figures/B,91,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H128,0.8721563459031902,0.860259531437334,0.8834265609953407,figures/B,92,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H128,0.9993646603050582,0.9992087433817792,0.9995295558192504,figures/B,93,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,50,H256,0.5,0.5,0.5,figures/B,94,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,200,H256,0.6274234021338256,0.6120723643611954,0.6415935407946367,figures/B,95,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,500,H256,0.8423800575761545,0.8343253900229481,0.8536372300205898,figures/B,96,mean,1,direct
+ED1,a,a   1-back,Balanced accuracy,Optimizer update,line,0.5,1000,H256,0.9686589322611292,0.923681126902879,0.9995550014846404,figures/B,97,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H8,0.5,0.5,0.5,figures/B,98,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H8,0.5,0.5,0.5,figures/B,99,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H8,0.5026613542434514,0.5010974366892914,0.5042779207532525,figures/B,100,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H8,0.5459480976580335,0.539073121624454,0.5533833127369147,figures/B,101,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H16,0.5,0.5,0.5,figures/B,102,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H16,0.5,0.5,0.5,figures/B,103,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H16,0.5373093408938396,0.5309129761290382,0.5432692410862534,figures/B,104,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H16,0.7198070923075892,0.6983960545064893,0.7418389833763137,figures/B,105,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H32,0.5,0.5,0.5,figures/B,106,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H32,0.5,0.5,0.5,figures/B,107,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H32,0.6564915132770326,0.6417215931890724,0.6713611448722782,figures/B,108,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H32,0.9423385196223608,0.9308585141319532,0.952859395964123,figures/B,109,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H64,0.5,0.5,0.5,figures/B,110,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H64,0.508044574329737,0.5034850178139924,0.512770903481857,figures/B,111,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H64,0.8127436440072973,0.8029792423819166,0.8224461867762562,figures/B,112,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H64,0.9968756072715872,0.9962073630476516,0.99753932809611,figures/B,113,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H128,0.5,0.5,0.5,figures/B,114,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H128,0.5463246478693105,0.5356365842031146,0.5565054571926623,figures/B,115,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H128,0.8572355306366438,0.8478999231933761,0.8656678364001,figures/B,116,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H128,0.9994475846876044,0.9992215765052264,0.9996898015264024,figures/B,117,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,50,H256,0.5,0.5,0.5,figures/B,118,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,200,H256,0.5862479426976972,0.5743238487469292,0.5971117933161153,figures/B,119,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,500,H256,0.8360934783689293,0.8324573992518746,0.8402632894719892,figures/B,120,mean,1,direct
+ED1,b,b   2-back,Balanced accuracy,Optimizer update,line,0.5,1000,H256,0.96917555295294,0.9243291280226896,0.9999751222786734,figures/B,121,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H8,0.5,0.5,0.5,figures/B,122,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H8,0.5,0.5,0.5,figures/B,123,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H8,0.5013360598899734,0.5005029373843696,0.5023246579183951,figures/B,124,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H8,0.529417153399395,0.5224886044033933,0.5361933688202366,figures/B,125,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H16,0.5,0.5,0.5,figures/B,126,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H16,0.5,0.5,0.5,figures/B,127,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H16,0.5327570985183007,0.5216886574315546,0.5449056479489529,figures/B,128,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H16,0.6482347097619111,0.6272026201300771,0.6679083322095732,figures/B,129,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H32,0.5,0.5,0.5,figures/B,130,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H32,0.5,0.5,0.5,figures/B,131,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H32,0.6225636411358046,0.6114169730896774,0.6352610358195839,figures/B,132,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H32,0.9080132055524948,0.8953895606137559,0.920735377864495,figures/B,133,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H64,0.5,0.5,0.5,figures/B,134,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H64,0.5059204178518129,0.5023719067449072,0.5100461240846003,figures/B,135,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H64,0.7975281848522888,0.7815414095531558,0.814556483751584,figures/B,136,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H64,0.996699669915566,0.9946558750510286,0.9982855449875788,figures/B,137,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H128,0.5,0.5,0.5,figures/B,138,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H128,0.550072079659407,0.5445853788545971,0.556478964970442,figures/B,139,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H128,0.8701333303153375,0.8572637858636424,0.8823549548800931,figures/B,140,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H128,0.999706825465234,0.9994612321906376,0.9999325190810978,figures/B,141,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,50,H256,0.5,0.5,0.5,figures/B,142,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,200,H256,0.584725483144277,0.5760493032044784,0.592536583597841,figures/B,143,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,500,H256,0.8389849723114244,0.8311682345505186,0.8490884871689682,figures/B,144,mean,1,direct
+ED1,c,c   3-back,Balanced accuracy,Optimizer update,line,0.5,1000,H256,0.9717828312542366,0.9322619098157228,0.9999150825615998,figures/B,145,mean,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,8,RNN,217.0,,,sources/models,2,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,16,RNN,561.0,,,sources/models,5,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,32,RNN,1633.0,,,sources/models,3,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,64,RNN,5313.0,,,sources/models,6,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,128,RNN,18817.0,,,sources/models,4,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,256,RNN,70401.0,,,sources/models,7,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,8,GRU,633.0,,,sources/models,20,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,16,GRU,1649.0,,,sources/models,24,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,32,GRU,4833.0,,,sources/models,21,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,64,GRU,15809.0,,,sources/models,22,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,128,GRU,56193.0,,,sources/models,23,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,256,GRU,210689.0,,,sources/models,25,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,8,LSTM,841.0,,,sources/models,38,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,16,LSTM,2193.0,,,sources/models,42,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,32,LSTM,6433.0,,,sources/models,39,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,64,LSTM,21057.0,,,sources/models,43,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,128,LSTM,74881.0,,,sources/models,41,params,1,direct
+ED1,d,d   Model size at fixed input dimension,Trainable parameters,Hidden units,log,,256,LSTM,280833.0,,,sources/models,40,params,1,direct

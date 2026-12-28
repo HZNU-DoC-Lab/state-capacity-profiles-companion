@@ -1,0 +1,7 @@
+"figure_panel","source_display","source_panel","source_title","source_unit","axis","kind","reference","label","series","value","low","high","table","csv_lines","field","source_multiplier","aggregation"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"n-back","Mixed",0.0607479423356589,0.0438152542391877,0.0744266648250626,"sources/axis",132,"mean",1,"direct"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"n-back","Single",0.0701447770493334,0.0621239526382279,0.0781484816042111,"sources/axis",324,"mean",1,"direct"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"Go/no-go","Mixed",0.0400750863288402,0.0328034897252649,0.0468186975499464,"sources/axis",84,"mean",1,"direct"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"Go/no-go","Single",0.0501597525404571,0.047655714752716,0.0523791097438585,"sources/axis",260,"mean",1,"direct"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"XOR","Mixed",0.0460746889346989,0.0291799156519053,0.0598651693575676,"sources/axis",36,"mean",1,"direct"
+"FigS2f","Fig2","d","d   Width estimation","Reduction in absolute error","Held-out width","point",0,"XOR","Single",0.029180009721182,0.010632721373621,0.0455472301785818,"sources/axis",196,"mean",1,"direct"

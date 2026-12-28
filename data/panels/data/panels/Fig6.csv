@@ -1,0 +1,18 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+Fig6,a,a   Human load contrasts,Accuracy change (pp),,point,0.0,Warsaw|3 vs 1,Estimate,-16.11538461538461,-17.76923076923077,-14.538461538461538,figures/H,2,mean,100,direct
+Fig6,a,a   Human load contrasts,Accuracy change (pp),,point,0.0,Toronto|2 vs 1,Estimate,-11.45729446362357,-13.911895857307249,-9.2192734305076,figures/H,3,mean,100,direct
+Fig6,b,b   Sleep restriction,Score change (pp),Short minus normal sleep,point,0.0,2-back,Estimate,-0.5050505050505,-3.43484848484848,2.06161616161615,figures/H,4,mean,100,direct
+Fig6,b,b   Sleep restriction,Score change (pp),Short minus normal sleep,point,0.0,Sternberg,Estimate,-2.89351852291666,-5.6712963063020805,-0.23148148536458,figures/H,5,mean,100,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,State,All windows,0.976088038329194,-0.0420605198642273,1.7701039931753155,sources/cog,2,gain,1,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,State with|controls,All windows,0.7400924200066938,-0.1355065296350044,1.57982880553492,sources/cog,3,gain,1,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,Capacity|after state,All windows,0.0064313100261767,-0.5760689763225528,0.5414047746894535,sources/cog,4,gain,1,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,State,Copies omitted,0.8564956391806433,-0.27085677501287,1.8577164904391208,sources/cog,8,gain,1,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,State with|controls,Copies omitted,0.6922887850726311,-0.3323347595595037,1.6386244985169662,sources/cog,9,gain,1,direct
+Fig6,c,c   State and prior capacity,RMSE reduction (pp),COG-BCI without vigilance,point,0.0,Capacity|after state,Copies omitted,-0.1931666470963336,-0.6453526920663282,0.3868593866345832,sources/cog,10,gain,1,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H8,Estimate,-3.94585393070986,-4.43841724607414,-3.35930827817183,figures/I,2,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H16,Estimate,-9.12837485019384,-10.02824150203965,-8.11590059598009,figures/I,3,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H32,Estimate,-2.62262307328597,-2.97662711663945,-2.33561837872895,figures/I,4,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H64,Estimate,-0.04589599619987,-0.14805411504070998,0.03573287515269,figures/I,5,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H128,Estimate,0.01678714427785,0.003199919459288796,0.030279722443619997,figures/I,6,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,H256,Estimate,0.17002241988409,0.01053608956136,0.47102903336015006,figures/I,7,mean,100,direct
+Fig6,d,d   Load cost across systems,Accuracy change (pp),3-back minus 1-back,point,0.0,Human,Estimate,-16.11538461538461,-17.76923076923077,-14.538461538461538,figures/I,8,mean,100,direct

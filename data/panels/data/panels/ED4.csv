@@ -1,0 +1,21 @@
+display,panel,title,unit,axis,kind,reference,label,series,value,low,high,table,csv_lines,field,multiplier,aggregation
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,None,Geometry,0.5987520739984394,,,o:partial,2,rho,1,direct
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,Width,Geometry,0.1690031255905407,0.0969820827694402,0.2292620008383133,o:partial,3,rho,1,direct
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,"Width, source,|task",Geometry,0.0840683420923521,-0.0013544516121342,0.1661149846013692,o:partial,4,rho,1,direct
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,None,Dimension,0.3809367026048679,,,o:partial,5,rho,1,direct
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,Width,Dimension,-0.0166254903844889,-0.0577313391760815,0.0282985336177711,o:partial,6,rho,1,direct
+ED4,a,a   Association with capacity,Rank correlation,Adjustment,point,0.0,"Width, source,|task",Dimension,-0.0391644750849448,-0.0785044400719257,0.007360335964534,o:partial,7,rho,1,direct
+ED4,b,b   Load by capacity in Berlin,Interaction coefficient,Full model,point,0.0,Accuracy,Estimate,0.1425972761635537,0.1125829163092283,0.167768592049881,o:full,4,beta,1,direct
+ED4,b,b   Load by capacity in Berlin,Interaction coefficient,Full model,point,0.0,Median RT,Estimate,-0.1143638976482451,-0.201765642502934,0.076207377494541,o:full,8,beta,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,20–29,Consecutive,0.3767021933233291,,,o:reliability,6,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,20–29,Interleaved,0.5005011639927996,,,o:reliability,7,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,30–49,Consecutive,0.5285677570375394,,,o:reliability,8,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,30–49,Interleaved,0.8351530888221592,,,o:reliability,9,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,50–99,Consecutive,0.6827881473986254,,,o:reliability,10,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,50–99,Interleaved,0.7282763454937532,,,o:reliability,11,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,100–199,Consecutive,0.8673941552988336,,,o:reliability,2,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,100–199,Interleaved,0.8900498524518854,,,o:reliability,3,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,200+,Consecutive,0.843213952385495,,,o:reliability,4,corrected_mean,1,direct
+ED4,c,c   Split agreement,Mean cosine similarity,Trials per record,point,,200+,Interleaved,0.9057329587276904,,,o:reliability,5,corrected_mean,1,direct
+ED4,d,d   Order and prediction,RMSE reduction (pp),All visits,point,0.0,File order,Estimate,0.25290681407648,-0.014792862177700001,0.5001939589605999,o:order,3,gain,100,direct
+ED4,d,d   Order and prediction,RMSE reduction (pp),All visits,point,0.0,Acquisition,Estimate,0.44437510887157994,0.07110356621958,0.78262396561569,o:order,4,gain,100,direct
